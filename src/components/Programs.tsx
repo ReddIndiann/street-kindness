@@ -1,31 +1,27 @@
-const programs = [
+const whatWeDo = [
   {
     number: "01",
-    title: "Hot Meals & Mobile Kitchens",
-    location: "Makola, Agbogbloshie & Kejetia",
+    title: "Meals & Drinking Water",
     description:
-      "Every Saturday at dawn, our kitchen teams cook and distribute warm waakye, jollof, clean sachet water, and fruit to unhoused residents and night-market workers.",
+      "Prepare and distribute warm meals, drinking water, and beverages to people in need.",
   },
   {
     number: "02",
-    title: "Kayayei & Youth Apprenticeships",
-    location: "Accra & Kumasi",
+    title: "Clothing & Essentials",
     description:
-      "Six-month vocational placements in tailoring, beadmaking, and catering, paired with basic literacy classes and community savings circles.",
+      "Provide wearable clothing and everyday essential items to those without proper support.",
   },
   {
     number: "03",
-    title: "Street Health & NHIS Registration",
-    location: "Greater Accra & Northern Region",
+    title: "Community Outreach",
     description:
-      "Pop-up medical screenings with volunteer nurses, malaria testing, maternal care referrals, and sponsored National Health Insurance Scheme (NHIS) cards.",
+      "Organize community outreach—starting with our orphanage donation on 1 January 2027, followed by street support, rural schools, and villages.",
   },
   {
     number: "04",
-    title: "Shelter & Family Reintegration",
-    location: "Tamale & Accra",
+    title: "Collective Giving",
     description:
-      "Safe transitional housing, trauma-informed counseling, and mediation to reunite street-connected children with supportive relatives.",
+      "Encourage people everywhere to make a difference through collective giving and acts of kindness.",
   },
 ];
 
@@ -33,39 +29,38 @@ export function Programs() {
   return (
     <section id="programs" className="border-b border-border bg-surface py-16 sm:py-24">
       <div className="container">
-        <div className="max-w-2xl">
-          <p className="section-label">Our Work</p>
-          <h2 className="section-heading">
-            Four pillars of practical street support.
-          </h2>
-          <p className="section-description">
-            We pair immediate relief—food, water, and medical care—with
-            long-term pathways off the street.
-          </p>
-        </div>
+        <div className="grid gap-10 lg:grid-cols-12 lg:items-start">
+          <div className="lg:col-span-5">
+            <p className="section-label">Why We Exist</p>
+            <h2 className="section-heading">
+              Seen, valued, and loved.
+            </h2>
+            <p className="section-description">
+              We exist to remind the less privileged that they are seen, valued,
+              and loved. Beyond giving material support, we aim to restore
+              smiles, preserve dignity, and inspire a culture of kindness within
+              our communities.
+            </p>
+          </div>
 
-        <div className="mt-12 grid gap-6 md:grid-cols-2">
-          {programs.map((program) => (
-            <article
-              key={program.number}
-              className="border border-border bg-white p-6 sm:p-8"
-            >
-              <div className="flex items-center justify-between gap-4">
+          <div className="grid gap-6 sm:grid-cols-2 lg:col-span-7">
+            {whatWeDo.map((item) => (
+              <article
+                key={item.number}
+                className="border border-border bg-white p-6"
+              >
                 <span className="font-display text-lg font-bold text-[#C81E25]">
-                  {program.number}
+                  {item.number}
                 </span>
-                <span className="text-xs font-medium text-text-muted">
-                  {program.location}
-                </span>
-              </div>
-              <h3 className="mt-4 font-display text-xl font-bold text-text">
-                {program.title}
-              </h3>
-              <p className="mt-2.5 text-sm leading-relaxed text-text-muted">
-                {program.description}
-              </p>
-            </article>
-          ))}
+                <h3 className="mt-3 font-display text-lg font-bold text-text">
+                  {item.title}
+                </h3>
+                <p className="mt-2 text-sm leading-relaxed text-text-muted">
+                  {item.description}
+                </p>
+              </article>
+            ))}
+          </div>
         </div>
       </div>
     </section>

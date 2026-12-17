@@ -15,6 +15,18 @@ export function App() {
       <Navbar onOpenDonate={() => setDonateOpen(true)} />
       <main>
         <Hero onOpenDonate={() => setDonateOpen(true)} />
+        <section className="border-b border-border bg-[#141414] py-5 text-center text-stone-200">
+          <div className="container">
+            <p className="mx-auto max-w-4xl text-sm leading-relaxed sm:text-base">
+              Our mission is simple: to bring people together through
+              compassion, generosity, and collective action to share food,
+              clothing, drinking water, and hope with those in need.{' '}
+              <span className="font-semibold text-[#F5B727]">
+                Our first outreach is planned for 1 January 2027.
+              </span>
+            </p>
+          </div>
+        </section>
         <Programs />
         <ImpactStats />
         <VolunteerSection />

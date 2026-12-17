@@ -53,19 +53,16 @@ export function Hero({ onOpenDonate }: HeroProps) {
 
       <div className="container relative z-10 py-16 text-center sm:py-28">
         <div className="mx-auto max-w-3xl">
-          <h1 className="font-display text-3xl font-bold leading-[1.08] tracking-[-0.025em] text-white sm:text-5xl lg:text-[4rem]">
-            Restoring dignity on the{" "}
+          <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#F5B727]">
+            Compassion in Action. Hope in Every Heart.
+          </p>
+          <h1 className="mt-4 font-display text-3xl font-bold leading-[1.08] tracking-[-0.025em] text-white sm:text-5xl lg:text-[4rem]">
+            A little kindness can make a{' '}
             <span className="underline underline-offset-4 decoration-[#F5B727]">
-              streets of Ghana
+              world of difference
             </span>
             .
           </h1>
-          <p className="mx-auto mt-6 max-w-xl text-base leading-relaxed text-stone-200 sm:text-lg">
-            Street Kindness Project is a community-led NGO standing beside
-            unhoused neighbors, street-connected youth, and{" "}
-            <em className="font-medium text-white">kayayei</em> head porters
-            across Accra, Kumasi, and Tamale.
-          </p>
 
           <div className="mt-8 flex flex-wrap items-center justify-center gap-4">
             <Button size="lg" onClick={onOpenDonate}>
