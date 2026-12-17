@@ -37,14 +37,18 @@ export function VolunteerSection() {
       <div className="container">
         <div className="grid lg:grid-cols-12 lg:items-start lg:gap-12">
           <div className="lg:col-span-5 mb-12 lg:mb-0">
-            <p className="section-label">Join the Movement</p>
+            <p className="section-label">Be Part of the Change</p>
             <h2 className="section-heading">
-              Lend your hands, your voice, or your Saturday morning.
+              You don&apos;t have to be wealthy to be kind.
             </h2>
             <p className="section-description">
-              Whether you’re a nurse in Kumasi, a university student in Legon,
-              or a driver in Tamale, there is a place for you on our outreach
-              teams.
+              You don&apos;t have to change the whole world to make a
+              difference. One contribution, one helping hand, one act of love
+              can bring hope to someone who needs it most.
+            </p>
+            <p className="mt-4 text-sm font-semibold text-text">
+              Join us. Give with love. Serve with compassion. Together, we give.
+              Together, we care. Together, we make a difference.
             </p>
 
             <ul className="mt-10 space-y-4 text-sm text-text-muted">

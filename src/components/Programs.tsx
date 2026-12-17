@@ -1,27 +1,33 @@
 const whatWeDo = [
   {
     number: "01",
-    title: "Meals & Drinking Water",
+    title: "Prepare & Distribute Meals",
     description:
-      "Prepare and distribute warm meals, drinking water, and beverages to people in need.",
+      "Prepare and distribute warm, nutritious meals to people in need.",
   },
   {
     number: "02",
-    title: "Clothing & Essentials",
+    title: "Clothing & Essential Items",
     description:
-      "Provide wearable clothing and everyday essential items to those without proper support.",
+      "Provide clothing and everyday essential items to those without proper support.",
   },
   {
     number: "03",
-    title: "Community Outreach",
+    title: "Drinking Water & Beverages",
     description:
-      "Organize community outreach—starting with our orphanage donation on 1 January 2027, followed by street support, rural schools, and villages.",
+      "Share clean drinking water and beverages during street outreach.",
   },
   {
     number: "04",
+    title: "Community Outreach",
+    description:
+      "Organize community outreach and acts of kindness—starting 1 January 2027.",
+  },
+  {
+    number: "05",
     title: "Collective Giving",
     description:
-      "Encourage people everywhere to make a difference through collective giving and acts of kindness.",
+      "Encourage people to make a difference through collective giving.",
   },
 ];
 
@@ -33,17 +39,22 @@ export function Programs() {
           <div className="lg:col-span-5">
             <p className="section-label">Why We Exist</p>
             <h2 className="section-heading">
-              Seen, valued, and loved.
+              No one deserves to be forgotten.
             </h2>
             <p className="section-description">
+              Every day, people walk the streets carrying silent struggles—some
+              hungry, some without proper clothing, and some simply longing to
+              feel that someone cares.
+            </p>
+            <p className="mt-4 text-sm leading-relaxed text-text-muted">
               We exist to remind the less privileged that they are seen, valued,
               and loved. Beyond giving material support, we aim to restore
               smiles, preserve dignity, and inspire a culture of kindness within
-              our communities.
+              our communities. Every act of kindness matters.
             </p>
           </div>
 
-          <div className="grid gap-6 sm:grid-cols-2 lg:col-span-7">
+          <div className="grid gap-5 sm:grid-cols-2 lg:col-span-7">
             {whatWeDo.map((item) => (
               <article
                 key={item.number}
